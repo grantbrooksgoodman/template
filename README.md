@@ -46,7 +46,7 @@ The template includes a complete sample feature flow – splash screen, content 
 
 | Platform | Minimum Version |
 | --- | --- |
-| iOS | 18.0 |
+| iOS | 26.0 |
 
 ---
 

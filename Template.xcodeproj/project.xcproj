@@ -1,0 +1,630 @@
+{
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+      "af",
+      "ar",
+      "az",
+      "be",
+      "bg",
+      "bn",
+      "bs",
+      "ca",
+      "cs",
+      "cy",
+      "da",
+      "de",
+      "el",
+      "eo",
+      "es",
+      "et",
+      "eu",
+      "fa",
+      "fi",
+      "fr",
+      "ga",
+      "gd",
+      "gl",
+      "gu",
+      "he",
+      "hi",
+      "hr",
+      "ht",
+      "hu",
+      "hy",
+      "id",
+      "is",
+      "it",
+      "ja",
+      "ka",
+      "kk",
+      "kn",
+      "ko",
+      "ky",
+      "lt",
+      "mg",
+      "mi",
+      "mk",
+      "ml",
+      "mn",
+      "mt",
+      "nl",
+      "pa",
+      "pl",
+      "pt-BR",
+      "ro",
+      "ru",
+      "si",
+      "sk",
+      "sl",
+      "sq",
+      "sr",
+      "su",
+      "sv",
+      "sw",
+      "ta",
+      "te",
+      "tg",
+      "th",
+      "tr",
+      "tt",
+      "uk",
+      "ur",
+      "uz",
+      "vi",
+      "yi",
+      "zh-HK",
+      "zh-Hans",
+      "zh-Hant",
+    ],
+  },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/grantbrooksgoodman/app-subsystem",
+      "version": {
+        "branch": "main",
+      },
+    },
+  ],
+  "files": [
+    {
+      "kind": "group",
+      "path": "Sources",
+      "children": [
+        { "path": "Application.swift", "target-membership": [ "Template/compile-sources" ] },
+        {
+          "kind": "group",
+          "path": "Bundle",
+          "children": [
+            {
+              "kind": "group",
+              "path": "Delegates",
+              "children": [
+                { "path": "AppDelegate.swift", "target-membership": [ "Template/compile-sources" ] },
+                { "path": "SceneDelegate.swift", "target-membership": [ "Template/compile-sources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Navigators",
+              "children": [
+                { "path": "SampleContentNavigator.swift", "target-membership": [ "Template/compile-sources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Themes",
+              "children": [
+                { "path": "CustomColors.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+                { "path": "UIThemes.swift", "target-membership": [ "Template/compile-sources" ] },
+              ],
+            },
+            { "path": "CacheDomains.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "DevModeActions.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "ExceptionCatalog.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "LocalizedStringKeys.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "LoggerDomains.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "PersistentStorageKeys.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "RootSheets.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "SharedEvents.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "SharedStates.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "StoredItemKeys.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "TranslatedLabelStringCollection.swift", "target-membership": [ "Template/compile-sources" ] },
+          ],
+        }, {
+          "kind": "group",
+          "path": "Modules",
+          "children": [
+            {
+              "kind": "group",
+              "path": "Content",
+              "children": [
+                {
+                  "kind": "group",
+                  "path": "Shared",
+                  "children": [
+                    {
+                      "kind": "group",
+                      "path": "Constants",
+                      "children": [
+                        { "path": "AppConstants+SplashPageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                      ],
+                    }, {
+                      "kind": "group",
+                      "path": "Views",
+                      "children": [
+                        {
+                          "kind": "group",
+                          "path": "SplashPageView",
+                          "children": [
+                            { "path": "SplashPageReducer.swift", "target-membership": [ "Template/compile-sources" ] },
+                            { "path": "SplashPageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                          ],
+                        },
+                      ],
+                    },
+                  ],
+                }, {
+                  "kind": "group",
+                  "path": "Sample",
+                  "children": [
+                    {
+                      "kind": "group",
+                      "path": "Constants",
+                      "children": [
+                        { "path": "AppConstants+DetailPageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                        { "path": "AppConstants+SamplePageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                      ],
+                    }, {
+                      "kind": "group",
+                      "path": "Views",
+                      "children": [
+                        {
+                          "kind": "group",
+                          "path": "DetailPageView",
+                          "children": [
+                            { "path": "DetailPageReducer.swift", "target-membership": [ "Template/compile-sources" ] },
+                            { "path": "DetailPageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                          ],
+                        }, {
+                          "kind": "group",
+                          "path": "EmptyPageView",
+                          "children": [
+                            { "path": "EmptyPageReducer.swift", "target-membership": [ "Template/compile-sources" ] },
+                            { "path": "EmptyPageView.swift", "target-membership": [ "Template/compile-sources" ] },
+                          ],
+                        }, {
+                          "kind": "group",
+                          "path": "SamplePageView",
+                          "children": [
+                            { "path": "SamplePageReducer.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+                            { "path": "SamplePageView.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+                            { "path": "SamplePageViewStrings.swift", "target-membership": [ "Template/compile-sources" ] },
+                          ],
+                        },
+                        { "path": "SampleContentContainerView.swift", "target-membership": [ "Template/compile-sources" ] },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        }, {
+          "kind": "group",
+          "path": "Navigation",
+          "children": [
+            { "path": "NavigationCoordinatorDependency.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "RootNavigationService.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "RootNavigator.swift", "target-membership": [ "Template/compile-sources" ] },
+            { "path": "RootView.swift", "encoding": "utf8", "target-membership": [ "Template/compile-sources" ] },
+          ],
+        }, {
+          "kind": "group",
+          "path": "Resources",
+          "children": [
+            {
+              "kind": "group",
+              "path": "Images",
+              "children": [
+                { "path": "Assets.xcassets", "target-membership": [ "Template/resources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Property Lists",
+              "children": [
+                { "path": "Info.plist", "encoding": "utf8" },
+                { "path": "LocalizedStrings.plist", "encoding": "utf8", "target-membership": [ "Template/resources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Other",
+              "children": [
+                {
+                  "kind": "variant-group",
+                  "name": "Localizable.strings",
+                  "target-membership": [
+                    "Template/resources",
+                  ],
+                  "children": [
+                    {
+                      "path": "en.lproj/Localizable.strings",
+                    }, {
+                      "path": "af.lproj/Localizable.strings",
+                    }, {
+                      "path": "sq.lproj/Localizable.strings",
+                    }, {
+                      "path": "ar.lproj/Localizable.strings",
+                    }, {
+                      "path": "hy.lproj/Localizable.strings",
+                    }, {
+                      "path": "az.lproj/Localizable.strings",
+                    }, {
+                      "path": "bn.lproj/Localizable.strings",
+                    }, {
+                      "path": "eu.lproj/Localizable.strings",
+                    }, {
+                      "path": "be.lproj/Localizable.strings",
+                    }, {
+                      "path": "bs.lproj/Localizable.strings",
+                    }, {
+                      "path": "bg.lproj/Localizable.strings",
+                    }, {
+                      "path": "ca.lproj/Localizable.strings",
+                    }, {
+                      "path": "zh-HK.lproj/Localizable.strings",
+                    }, {
+                      "path": "zh-Hans.lproj/Localizable.strings",
+                    }, {
+                      "path": "zh-Hant.lproj/Localizable.strings",
+                    }, {
+                      "path": "hr.lproj/Localizable.strings",
+                    }, {
+                      "path": "cs.lproj/Localizable.strings",
+                    }, {
+                      "path": "da.lproj/Localizable.strings",
+                    }, {
+                      "path": "nl.lproj/Localizable.strings",
+                    }, {
+                      "path": "eo.lproj/Localizable.strings",
+                    }, {
+                      "path": "et.lproj/Localizable.strings",
+                    }, {
+                      "path": "fi.lproj/Localizable.strings",
+                    }, {
+                      "path": "fr.lproj/Localizable.strings",
+                    }, {
+                      "path": "gl.lproj/Localizable.strings",
+                    }, {
+                      "path": "ka.lproj/Localizable.strings",
+                    }, {
+                      "path": "de.lproj/Localizable.strings",
+                    }, {
+                      "path": "el.lproj/Localizable.strings",
+                    }, {
+                      "path": "gu.lproj/Localizable.strings",
+                    }, {
+                      "path": "ht.lproj/Localizable.strings",
+                    }, {
+                      "path": "he.lproj/Localizable.strings",
+                    }, {
+                      "path": "hi.lproj/Localizable.strings",
+                    }, {
+                      "path": "hu.lproj/Localizable.strings",
+                    }, {
+                      "path": "is.lproj/Localizable.strings",
+                    }, {
+                      "path": "id.lproj/Localizable.strings",
+                    }, {
+                      "path": "ga.lproj/Localizable.strings",
+                    }, {
+                      "path": "it.lproj/Localizable.strings",
+                    }, {
+                      "path": "ja.lproj/Localizable.strings",
+                    }, {
+                      "path": "kn.lproj/Localizable.strings",
+                    }, {
+                      "path": "kk.lproj/Localizable.strings",
+                    }, {
+                      "path": "ko.lproj/Localizable.strings",
+                    }, {
+                      "path": "ky.lproj/Localizable.strings",
+                    }, {
+                      "path": "lt.lproj/Localizable.strings",
+                    }, {
+                      "path": "ml.lproj/Localizable.strings",
+                    }, {
+                      "path": "mk.lproj/Localizable.strings",
+                    }, {
+                      "path": "mg.lproj/Localizable.strings",
+                    }, {
+                      "path": "mt.lproj/Localizable.strings",
+                    }, {
+                      "path": "mi.lproj/Localizable.strings",
+                    }, {
+                      "path": "mn.lproj/Localizable.strings",
+                    }, {
+                      "path": "fa.lproj/Localizable.strings",
+                    }, {
+                      "path": "pl.lproj/Localizable.strings",
+                    }, {
+                      "path": "pt-BR.lproj/Localizable.strings",
+                    }, {
+                      "path": "pa.lproj/Localizable.strings",
+                    }, {
+                      "path": "ro.lproj/Localizable.strings",
+                    }, {
+                      "path": "ru.lproj/Localizable.strings",
+                    }, {
+                      "path": "gd.lproj/Localizable.strings",
+                    }, {
+                      "path": "sr.lproj/Localizable.strings",
+                    }, {
+                      "path": "sk.lproj/Localizable.strings",
+                    }, {
+                      "path": "si.lproj/Localizable.strings",
+                    }, {
+                      "path": "sl.lproj/Localizable.strings",
+                    }, {
+                      "path": "es.lproj/Localizable.strings",
+                    }, {
+                      "path": "su.lproj/Localizable.strings",
+                    }, {
+                      "path": "sw.lproj/Localizable.strings",
+                    }, {
+                      "path": "sv.lproj/Localizable.strings",
+                    }, {
+                      "path": "tg.lproj/Localizable.strings",
+                    }, {
+                      "path": "ta.lproj/Localizable.strings",
+                    }, {
+                      "path": "tt.lproj/Localizable.strings",
+                    }, {
+                      "path": "te.lproj/Localizable.strings",
+                    }, {
+                      "path": "th.lproj/Localizable.strings",
+                    }, {
+                      "path": "tr.lproj/Localizable.strings",
+                    }, {
+                      "path": "uk.lproj/Localizable.strings",
+                    }, {
+                      "path": "ur.lproj/Localizable.strings",
+                    }, {
+                      "path": "uz.lproj/Localizable.strings",
+                    }, {
+                      "path": "vi.lproj/Localizable.strings",
+                    }, {
+                      "path": "cy.lproj/Localizable.strings",
+                    }, {
+                      "path": "yi.lproj/Localizable.strings",
+                    },
+                  ],
+                }, {
+                  "kind": "group",
+                  "path": "San Francisco Font",
+                  "children": [
+                    { "path": "San Francisco (Bold Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Bold).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Heavy Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Heavy).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Light Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Light).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Medium Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Medium).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Regular Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Regular).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Semibold Italic).otf", "target-membership": [ "Template/resources" ] },
+                    { "path": "San Francisco (Semibold).otf", "target-membership": [ "Template/resources" ] },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    }, {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/Template.app", "id": "A2DF2C5128199B660089DEA1", "type": "wrapper.application", "index": false },
+      ],
+    },
+  ],
+  "targets": [
+    {
+      "name": "Template",
+      "id": "A2DF2C5028199B660089DEA1",
+      "product": "Products/Template.app",
+      "product-type": "application",
+      "last-swift-migration": "26.0",
+      "build-phases": [
+        {
+          "kind": "script",
+          "name": "Run SwiftFormat",
+          "log-environment-variables": true,
+          "run-on-every-build": true,
+          "shell": "/bin/sh",
+          "script": [
+            "SWIFTFORMAT_VERSION=\"0.61.1\"",
+            "SWIFTFORMAT=\"${SRCROOT}/.build-tools/swiftformat\"",
+            "",
+            "if [ ! -f \"$SWIFTFORMAT\" ]; then",
+            "    mkdir -p \"${SRCROOT}/.build-tools\"",
+            "    curl -sL \"https://github.com/nicklockwood/SwiftFormat/releases/download/${SWIFTFORMAT_VERSION}/swiftformat.zip\" -o \"${SRCROOT}/.build-tools/swiftformat.zip\"",
+            "    unzip -oq \"${SRCROOT}/.build-tools/swiftformat.zip\" swiftformat -d \"${SRCROOT}/.build-tools/\"",
+            "    chmod +x \"$SWIFTFORMAT\"",
+            "    rm -f \"${SRCROOT}/.build-tools/swiftformat.zip\"",
+            "fi",
+            "",
+            "\"$SWIFTFORMAT\" --config \"${SRCROOT}/.swiftformat\" \"${SRCROOT}/Sources\"",
+            "",
+          ],
+        },
+        "compile-sources",
+        {
+          "kind": "script",
+          "name": "Run SwiftLint",
+          "log-environment-variables": true,
+          "run-on-every-build": true,
+          "shell": "/bin/sh",
+          "script": [
+            "SWIFTLINT_VERSION=\"0.63.2\"",
+            "SWIFTLINT=\"${SRCROOT}/.build-tools/swiftlint\"",
+            "",
+            "if [ ! -f \"$SWIFTLINT\" ]; then",
+            "    mkdir -p \"${SRCROOT}/.build-tools\"",
+            "    curl -sL \"https://github.com/realm/SwiftLint/releases/download/${SWIFTLINT_VERSION}/portable_swiftlint.zip\" -o \"${SRCROOT}/.build-tools/swiftlint.zip\"",
+            "    unzip -oq \"${SRCROOT}/.build-tools/swiftlint.zip\" swiftlint -d \"${SRCROOT}/.build-tools/\"",
+            "    chmod +x \"$SWIFTLINT\"",
+            "    rm -f \"${SRCROOT}/.build-tools/swiftlint.zip\"",
+            "fi",
+            "",
+            "\"$SWIFTLINT\" --config \"${SRCROOT}/.swiftlint.yml\" \"${SRCROOT}/Sources\"",
+            "",
+          ],
+        },
+        "frameworks",
+        "resources",
+        {
+          "kind": "script",
+          "name": "Stamp Build Date",
+          "log-environment-variables": true,
+          "run-on-every-build": true,
+          "shell": "/bin/sh",
+          "script": [
+            "#!/bin/bash",
+            "",
+            "set -e",
+            "PLIST=\"$INFOPLIST_FILE\"",
+            "",
+            "# Increment build number",
+            "BUILD_NUMBER=$(/usr/libexec/PlistBuddy -c \"Print :CFBundleVersion\" \"$PLIST\")",
+            "BUILD_NUMBER=$((BUILD_NUMBER + 1))",
+            "",
+            "# Current build timestamp",
+            "BUILD_DATE=$(date +%s)",
+            "",
+            "# Update CFBuildDate and CFBundleVersion",
+            "/usr/libexec/PlistBuddy -c \"Set :CFBuildDate $BUILD_DATE\" \"$PLIST\"",
+            "/usr/libexec/PlistBuddy -c \"Set :CFBundleVersion $BUILD_NUMBER\" \"$PLIST\"",
+            "",
+            "# Conditionally set CFFirstCompileDate",
+            "PLACEHOLDER_FIRST_COMPILE_DATE=\"1183100400\"",
+            "CURRENT_FIRST_COMPILE_DATE=$(/usr/libexec/PlistBuddy -c \"Print :CFFirstCompileDate\" \"$PLIST\" 2>/dev/null || echo \"\")",
+            "",
+            "if [[ \"$CURRENT_FIRST_COMPILE_DATE\" == \"$PLACEHOLDER_FIRST_COMPILE_DATE\" ]]; then",
+            "  /usr/libexec/PlistBuddy -c \"Set :CFFirstCompileDate $BUILD_DATE\" \"$PLIST\"",
+            "fi",
+            "",
+          ],
+        },
+      ],
+      "package-product-members": [
+        {
+          "package": "app-subsystem",
+          "product-name": "AppSubsystem",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "Application Icon",
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
+        "ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS": "YES",
+        "CLANG_ENABLE_MODULES": "YES",
+        "CODE_SIGN_STYLE": "Automatic",
+        "CURRENT_PROJECT_VERSION": "0",
+        "ENABLE_PREVIEWS": "YES",
+        "INFOPLIST_FILE": "Sources/Resources/Property Lists/Info.plist",
+        "IPHONEOS_DEPLOYMENT_TARGET": "26.0",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        ],
+        "MARKETING_VERSION": "0.0.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "us.neotechnica.template",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_OBJC_BRIDGING_HEADER": "",
+        "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+        "SWIFT_VERSION": "6.0",
+        "TARGETED_DEVICE_FAMILY": "1",
+      },
+    },
+  ],
+  "build-settings": {
+    "ALWAYS_SEARCH_USER_PATHS": "NO",
+    "ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS": "YES",
+    "CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED": "YES",
+    "CLANG_ANALYZER_NONNULL": "YES",
+    "CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION": "YES_AGGRESSIVE",
+    "CLANG_CXX_LANGUAGE_STANDARD": "gnu++14",
+    "CLANG_CXX_LIBRARY": "libc++",
+    "CLANG_ENABLE_MODULES": "YES",
+    "CLANG_ENABLE_OBJC_ARC": "YES",
+    "CLANG_ENABLE_OBJC_WEAK": "YES",
+    "CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING": "YES",
+    "CLANG_WARN_BOOL_CONVERSION": "YES",
+    "CLANG_WARN_COMMA": "YES",
+    "CLANG_WARN_CONSTANT_CONVERSION": "YES",
+    "CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS": "YES",
+    "CLANG_WARN_DIRECT_OBJC_ISA_USAGE": "YES_ERROR",
+    "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
+    "CLANG_WARN_EMPTY_BODY": "YES",
+    "CLANG_WARN_ENUM_CONVERSION": "YES",
+    "CLANG_WARN_INFINITE_RECURSION": "YES",
+    "CLANG_WARN_INT_CONVERSION": "YES",
+    "CLANG_WARN_NON_LITERAL_NULL_CONVERSION": "YES",
+    "CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF": "YES",
+    "CLANG_WARN_OBJC_LITERAL_CONVERSION": "YES",
+    "CLANG_WARN_OBJC_ROOT_CLASS": "YES_ERROR",
+    "CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER": "YES",
+    "CLANG_WARN_RANGE_LOOP_ANALYSIS": "YES",
+    "CLANG_WARN_STRICT_PROTOTYPES": "YES",
+    "CLANG_WARN_SUSPICIOUS_MOVE": "YES",
+    "CLANG_WARN_UNGUARDED_AVAILABILITY": "YES_AGGRESSIVE",
+    "CLANG_WARN_UNREACHABLE_CODE": "YES",
+    "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
+    "COPY_PHASE_STRIP": "NO",
+    "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
+    "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
+    "DEVELOPMENT_TEAM": "7R4R2FSWH9",
+    "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
+    "ENABLE_STRICT_OBJC_MSGSEND": "YES",
+    "ENABLE_TESTABILITY[config=Debug]": "YES",
+    "ENABLE_USER_SCRIPT_SANDBOXING": "NO",
+    "GCC_C_LANGUAGE_STANDARD": "gnu11",
+    "GCC_DYNAMIC_NO_PIC[config=Debug]": "NO",
+    "GCC_NO_COMMON_BLOCKS": "YES",
+    "GCC_OPTIMIZATION_LEVEL[config=Debug]": "0",
+    "GCC_PREPROCESSOR_DEFINITIONS[config=Debug]": [
+      "DEBUG=1",
+      "$(inherited)",
+    ],
+    "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
+    "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
+    "GCC_WARN_UNDECLARED_SELECTOR": "YES",
+    "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
+    "GCC_WARN_UNUSED_FUNCTION": "YES",
+    "GCC_WARN_UNUSED_VARIABLE": "YES",
+    "IPHONEOS_DEPLOYMENT_TARGET": "26.6",
+    "MTL_ENABLE_DEBUG_INFO[config=Debug]": "INCLUDE_SOURCE",
+    "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",
+    "MTL_FAST_MATH": "YES",
+    "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
+    "SDKROOT": "iphoneos",
+    "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
+    "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG",
+    "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
+    "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+    "SWIFT_OPTIMIZATION_LEVEL[config=Release]": "-O",
+    "SWIFT_STRICT_CONCURRENCY": "complete",
+    "SWIFT_VERSION": "6.0",
+    "VALIDATE_PRODUCT[config=Release]": "YES",
+  },
+  "last-upgrade": "26.2",
+  "last-swift-update": "12.2",
+}
