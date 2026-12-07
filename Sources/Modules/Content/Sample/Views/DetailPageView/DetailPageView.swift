@@ -107,8 +107,6 @@ struct DetailPageView: View {
         ) {
             viewModel.send(.popToSplashButtonTapped)
         }
-        .preferredStatusBarStyle(
-            UIApplication.isFullyV26Compatible ? .default : .lightContent
-        )
+        .preferredStatusBarStyle(.default)
     }
 }
