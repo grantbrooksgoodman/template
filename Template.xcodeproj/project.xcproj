@@ -526,6 +526,32 @@
             "",
           ],
         },
+        {
+          "kind": "script",
+          "name": "Embed Package Versions",
+          "log-environment-variables": true,
+          "output-paths": [
+            "$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Package.resolved",
+          ],
+          "run-on-every-build": true,
+          "shell": "/bin/sh",
+          "script": [
+            "#!/bin/bash",
+            "",
+            "set -e",
+            "RESOLVED=\"$PROJECT_FILE_PATH/project.xcworkspace/xcshareddata/swiftpm/Package.resolved\"",
+            "RESOURCES=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"",
+            "",
+            "# Embed resolved package versions",
+            "if [[ -f \"$RESOLVED\" ]]; then",
+            "  mkdir -p \"$RESOURCES\"",
+            "  cp -f \"$RESOLVED\" \"$RESOURCES/Package.resolved\"",
+            "else",
+            "  rm -f \"$RESOURCES/Package.resolved\"",
+            "fi",
+            "",
+          ],
+        },
       ],
       "package-product-members": [
         {
