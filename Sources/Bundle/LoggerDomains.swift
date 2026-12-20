@@ -40,7 +40,7 @@ extension LoggerDomain {
         /// session record.
         ///
         /// Messages logged to these domains still appear in the
-        /// console, but are not written to the session record file.
+        /// console, but are not written to any session record file.
         let domainsExcludedFromSessionRecord = [LoggerDomain]()
 
         /// The domains the logger subscribes to at launch.
